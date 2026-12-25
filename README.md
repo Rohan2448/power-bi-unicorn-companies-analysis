@@ -7,7 +7,9 @@ An interactive Power BI report that explores unicorn companies (private companie
 > [!TIP]
 > **▶️ Play the video for a quick tour of the report**
 
-[DRAG THE .MP4 HERE WHEN EDITING ON GITHUB]
+
+https://github.com/user-attachments/assets/3e77cc0d-ed49-4444-b47d-22c40c04b8cd
+
 
 ## Project overview
 A unicorn is a privately held company valued at more than $1 billion. This project analyses 1,074 unicorns as of April 2022 to understand where they are based, which industries they belong to, how much they have raised and how quickly they reached a $1Bn valuation. It answers questions such as:
