@@ -119,6 +119,7 @@ SELECTCOLUMNS (
 
 **Both pages**
 - Slicers for continent, country, year founded, year to reach $1Bn and industry, plus a reset button
+- Drill through from the summary page to the details page, with a back button to return
 
 ## Tools
 Power BI Desktop · Power Query · DAX · Power BI Service
